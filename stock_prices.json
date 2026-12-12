@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:49:24.130315",
+  "updated_at": "2026-12-12T12:45:58.972859",
   "prices": {
     "428560": 17005.0,
     "005380": 271500.0,
@@ -17,7 +17,7 @@
     "091160": 85340.0,
     "010120": 142900.0,
     "005290": 33000.0,
-    "357780": 247500.0,
+    "357780": 230000.0,
     "489790": 43850.0,
     "102120": 6300.0,
     "196170": 168700.0,
@@ -32,295 +32,295 @@
     "364970": 6545.0,
     "015760": 26500.0,
     "229200": 11250.0,
-    "URNM": 36.01,
-    "URA": 28.47,
-    "AAAU": 36.38,
-    "SLVR": 40.21,
+    "URNM": 36.33,
+    "URA": 28.67,
+    "AAAU": 36.64,
+    "SLVR": 40.2,
     "042700": 158900.0,
     "079550": 415000.0,
-    "440110": 32850.0,
+    "440110": 29550.0,
     "329180": 259500.0,
     "006800": 24450.0,
     "034020": 47750.0,
-    "ORCL": 96.76,
+    "ORCL": 97.18,
     "161890": 136300.0,
-    "VRT": 170.46,
-    "ALM": 7.27,
+    "VRT": 172.29,
+    "ALM": 7.21,
     "010130": 960000.0,
-    "ETN": 319.93,
-    "TSM": 324.26,
-    "DLR": 161.8,
-    "ROK": 384.37,
+    "ETN": 320.37,
+    "TSM": 330.97,
+    "DLR": 162.65,
+    "ROK": 386.16,
     "411060": 21785.0,
     "083450": 44500.0,
     "033500": 12300.0,
-    "SARO": 28.63
+    "SARO": 29.08
   },
   "price_details": {
     "041510": {
       "price": 88700.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "064350": {
       "price": 67800.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "091160": {
       "price": 85340.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "360750": {
       "price": 23095.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "379810": {
       "price": 22590.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "377300": {
       "price": 34300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "139230": {
       "price": 8370.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "364970": {
       "price": 6545.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "102120": {
       "price": 6300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "102110": {
       "price": 78600.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "357780": {
-      "price": 247500.0,
+      "price": 230000.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "316140": {
       "price": 30750.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "196170": {
       "price": 168700.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "133690": {
       "price": 151275.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "010120": {
       "price": 142900.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "005290": {
       "price": 33000.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "244580": {
       "price": 7600.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "055550": {
       "price": 85300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "015760": {
       "price": 26500.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "483340": {
       "price": 15240.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "017960": {
       "price": 12640.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "428560": {
       "price": 17005.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "000660": {
       "price": 1165000.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "005930": {
       "price": 175900.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "103590": {
       "price": 58200.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "030200": {
       "price": 45300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "489790": {
       "price": 43850.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "229200": {
       "price": 11250.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "005380": {
       "price": 271500.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "396500": {
       "price": 24410.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "URNM": {
-      "price": 36.01,
+      "price": 36.33,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "URA": {
-      "price": 28.47,
+      "price": 28.67,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "AAAU": {
-      "price": 36.38,
+      "price": 36.64,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "SLVR": {
-      "price": 40.21,
+      "price": 40.2,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "042700": {
       "price": 158900.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "079550": {
       "price": 415000.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "440110": {
-      "price": 32850.0,
+      "price": 29550.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "329180": {
       "price": 259500.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "006800": {
       "price": 24450.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "034020": {
       "price": 47750.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "ORCL": {
-      "price": 96.76,
+      "price": 97.18,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "161890": {
       "price": 136300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "VRT": {
-      "price": 170.46,
+      "price": 172.29,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "ALM": {
-      "price": 7.27,
+      "price": 7.21,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "010130": {
       "price": 960000.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "ETN": {
-      "price": 319.93,
+      "price": 320.37,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "TSM": {
-      "price": 324.26,
+      "price": 330.97,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "DLR": {
-      "price": 161.8,
+      "price": 162.65,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "ROK": {
-      "price": 384.37,
+      "price": 386.16,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     },
     "411060": {
       "price": 21785.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "083450": {
       "price": 44500.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "033500": {
       "price": 12300.0,
       "source": "yahoo",
-      "timestamp": "2026-12-10T15:30:00"
+      "timestamp": "2026-12-11T15:30:00"
     },
     "SARO": {
-      "price": 28.63,
+      "price": 29.08,
       "source": "yahoo",
-      "timestamp": "2026-12-10T16:00:00"
+      "timestamp": "2026-12-11T16:00:00"
     }
   }
 }
